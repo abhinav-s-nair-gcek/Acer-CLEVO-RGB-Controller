@@ -65,6 +65,14 @@ Please refer to the original repository for its licence and usage conditions. Th
 
 ## Disclaimer
 
+
+> [!WARNING]
+> **KNOWN ISSUE: SWITCHING BETWEEN LIGHTING EFFECTS MAY CAUSE THE APPLICATION TO CRASH.**
+>
+> The current version has an issue with stopping an already-running lighting effect before starting another one. This can cause the application to crash when switching effects.
+>
+> This issue is currently under investigation. Please be aware of this limitation when using the application.
+
 This is an independent community project. It is not officially affiliated with, endorsed by, or supported by Acer or CLEVO.
 
 Use at your own risk. Compatibility and functionality may vary depending on the laptop model and keyboard controller.
