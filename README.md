@@ -61,6 +61,26 @@ Special thanks to DeviceIoControl for developing the utility that made this proj
 
 The GUI and its Windows background-management workflow were developed by **Abhinav S. Nair**.
 
+
+## Prerequisites
+
+**CppKeyboardColour is REQUIRED for this application to work.**
+
+This application uses the CppKeyboardColour utility developed by DeviceIoControl to communicate with compatible CLEVO keyboard controllers.
+
+Before running Acer CLEVO RGB Controller:
+
+1. Download CppKeyboardColour from its original repository:
+   https://github.com/DeviceIoControl/CppKeyboardColour
+2. Follow its installation/setup instructions.
+3. Make sure the required `CLEVO_KeyboardColour.exe` utility is available at the expected location:
+   `C:\ClevoKB\Service\CLEVO_KeyboardColour.exe`
+4. Run Acer CLEVO RGB Controller with administrator privileges.
+
+**Without the required CppKeyboardColour utility installed and configured, this application will not work.**
+
+Refer to the original repository for its documentation and licence.
+
 Please refer to the original repository for its licence and usage conditions. The original utility is a separate project and is not owned by this repository.
 
 ## Disclaimer
